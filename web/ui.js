@@ -59,7 +59,7 @@
       gtabPlay: 'SPIELPRINZIP',
       guideKeys: 'Die Tastatur mit der aktuellen Belegung. Gold ist Spieler 1, Cyan ist Spieler 2 im lokalen Koop. Auf jeder belegten Taste steht ihre Aktion.',
       guideKeysNote: 'Spieler 1 bewegt mit WASD und den Pfeiltasten. Spieler 2 im lokalen Koop nutzt den Ziffernblock oder die Zahlenreihe 8 4 6 2 sowie O, P, Semikolon, die eckigen Klammern, Apostroph, Schrägstrich und Backslash. Im Online-Koop tippt jeder die Spieler-1-Belegung. Alles ist im Steuerungsfenster umlegbar.',
-      guidePad: 'Ein Standard-Gamepad (Xbox-, DualShock- oder 8BitDo-Layout). Anschließen, Stick bewegen, fertig.',
+      guidePad: 'Ein Standard-Gamepad im üblichen XInput-Layout. Anschließen, Stick bewegen, fertig.',
       guidePadNote: 'Das Pad folgt deinen Tastaturbelegungen: änderst du im Steuerungsfenster eine Taste, ändert sich das Pad mit.',
       clickBind: 'Taste oder Button anklicken zum Belegen',
       pickFirst: 'Wähle zuerst rechts eine Aktion.',
@@ -130,7 +130,7 @@
       gtabPlay: 'THE GAME',
       guideKeys: 'The keyboard with your current bindings. Gold is player one, cyan is player two in local co-op. Every bound key carries its action.',
       guideKeysNote: 'Player one moves with WASD and the arrow keys. Player two in local co-op uses the numpad or the number row 8 4 6 2, plus O, P, semicolon, the bracket keys, apostrophe, slash and backslash. Online, each player types the player-one layout. Everything is remappable in the controls window.',
-      guidePad: 'A standard gamepad (Xbox, DualShock or 8BitDo layout). Plug it in, move a stick and it works.',
+      guidePad: 'A standard gamepad in the usual XInput layout. Plug it in, move a stick and it works.',
       guidePadNote: 'The pad follows your key bindings: change a key in the controls window and the pad changes with it.',
       clickBind: 'Click a key or button to bind',
       pickFirst: 'Pick an action on the right first.',
@@ -428,21 +428,21 @@
        hairlines and the diamond sit underneath as the only ornament. */
     '#menu h1{font-family:"Rubik Mono One","Arial Black",ui-sans-serif,sans-serif;font-weight:400;' +
       'letter-spacing:.015em;line-height:1.16;padding:0 2px .1em;text-shadow:none;' +
-      'background:linear-gradient(180deg,#fffdf4 0%,#fff4cc 20%,#ffd76e 54%,#ffd76e 64%,#dcb05c 100%);' +
+      'background:linear-gradient(180deg,#fff9e2 0%,#fff1c4 26%,#ffd76e 58%,#ffd76e 70%,#d9a04a 100%);' +
       '-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;' +
-      'filter:drop-shadow(3px 4px 0 #40305e) drop-shadow(3px 4px 0 #2e2444) ' +
-        'drop-shadow(0 0 18px rgba(255,215,110,.34)) drop-shadow(0 0 50px rgba(217,180,90,.14))}',
+      'filter:drop-shadow(3px 4px 0 #3c2c58) drop-shadow(3px 4px 0 #2a2144) ' +
+        'drop-shadow(0 0 20px rgba(255,215,110,.3)) drop-shadow(0 0 52px rgba(255,200,90,.12))}',
     /* RAGE carries fire inside the glyphs: a vertical flame gradient clipped to
        the letters, slowly rising, with an ember band flickering over it. */
     '#menu h1 span{position:relative;display:inline-block;isolation:isolate;text-shadow:none;' +
       '-webkit-text-fill-color:transparent;color:transparent;' +
       'background-image:' +
         'radial-gradient(60% 38% at 50% 104%,rgba(255,255,235,.95),rgba(255,225,150,.4) 55%,rgba(255,190,90,0) 78%),' +
-        'linear-gradient(0deg,#a81c07 0%,#ff4a08 14%,#ff7a12 32%,#ffa41b 50%,#ffcf5e 68%,#fff3c4 88%,#fffdf0 100%);' +
-      'background-size:100% 100%,100% 260%;background-position:50% 100%,50% 74%;background-repeat:no-repeat,no-repeat;' +
+        'linear-gradient(0deg,#fffbe4 0%,#ffe9a4 12%,#ffc44e 30%,#ff9220 50%,#ff5f0c 70%,#d92c05 87%,#8d1a04 100%);' +
+      'background-size:100% 100%,100% 116%;background-position:50% 100%,50% 96%;background-repeat:no-repeat,no-repeat;' +
       '-webkit-background-clip:text;background-clip:text;' +
       'animation:vrFlame 3.8s ease-in-out infinite,vrRageGlow 7.6s ease-in-out infinite;' +
-      'filter:drop-shadow(4px 5px 0 #5a1c06) drop-shadow(0 0 12px rgba(255,130,35,.35)) drop-shadow(0 0 26px rgba(255,70,10,.16))}',
+      'filter:drop-shadow(4px 5px 0 #4a1206) drop-shadow(0 0 14px rgba(255,130,35,.4)) drop-shadow(0 0 30px rgba(255,90,15,.2))}',
     '#menu h1 span:before{content:"RAGE";position:absolute;left:0;top:0;z-index:0;pointer-events:none;' +
       'color:transparent;-webkit-text-fill-color:transparent;' +
       'background-image:' +
@@ -462,13 +462,13 @@
       'background-size:100% 320%;background-position:50% 110%;' +
       '-webkit-background-clip:text;background-clip:text;mix-blend-mode:screen;' +
       'animation:vrEmbers 3.4s linear infinite}',
-    '@keyframes vrFlame{0%,100%{background-position:50% 100%,50% 86%}40%{background-position:50% 100%,50% 34%}70%{background-position:50% 100%,50% 58%}}',
+    '@keyframes vrFlame{0%,100%{background-position:50% 100%,50% 100%}45%{background-position:50% 100%,50% 62%}72%{background-position:50% 100%,50% 84%}}',
     '@keyframes vrEmbers{0%{background-position:50% 108%;opacity:.35}45%{background-position:50% 46%;opacity:.85}100%{background-position:50% -34%;opacity:.35}}',
     '@keyframes vrRageGlow{' +
-      '0%,100%{filter:drop-shadow(4px 5px 0 #5a1c06) drop-shadow(0 0 10px rgba(255,130,35,.18)) drop-shadow(0 0 22px rgba(255,70,10,.08))}' +
-      '34%{filter:drop-shadow(4px 5px 0 #5a1c06) drop-shadow(0 0 22px rgba(255,150,40,.55)) drop-shadow(0 0 56px rgba(255,85,10,.3))}' +
-      '54%{filter:drop-shadow(4px 5px 0 #5a1c06) drop-shadow(0 0 36px rgba(255,186,70,1)) drop-shadow(0 0 96px rgba(255,90,10,.6))}' +
-      '76%{filter:drop-shadow(4px 5px 0 #5a1c06) drop-shadow(0 0 18px rgba(255,140,40,.5)) drop-shadow(0 0 44px rgba(255,80,10,.24))}}',
+      '0%,100%{filter:drop-shadow(4px 5px 0 #4a1206) drop-shadow(0 0 10px rgba(255,130,35,.18)) drop-shadow(0 0 22px rgba(255,70,10,.08))}' +
+      '34%{filter:drop-shadow(4px 5px 0 #4a1206) drop-shadow(0 0 22px rgba(255,150,40,.55)) drop-shadow(0 0 56px rgba(255,85,10,.3))}' +
+      '54%{filter:drop-shadow(4px 5px 0 #4a1206) drop-shadow(0 0 36px rgba(255,186,70,1)) drop-shadow(0 0 96px rgba(255,90,10,.6))}' +
+      '76%{filter:drop-shadow(4px 5px 0 #4a1206) drop-shadow(0 0 18px rgba(255,140,40,.5)) drop-shadow(0 0 44px rgba(255,80,10,.24))}}',
     '#menu h1:after{content:"";display:block;width:min(360px,62%);height:11px;margin-top:12px;' +
       'background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 60 14%27%3E%3Cg fill=%27none%27 stroke=%27%23ffd76e%27 stroke-width=%271.1%27%3E%3Cpath d=%27M18 7 L30 -5 L42 7 L30 19 Z%27 opacity=%27.85%27/%3E%3Cpath d=%27M24 7 L30 1 L36 7 L30 13 Z%27/%3E%3C/g%3E%3C/svg%3E"),' +
       'linear-gradient(90deg,rgba(255,215,110,0),rgba(255,215,110,.55) 18%,rgba(255,215,110,.55) 42%,rgba(255,215,110,0) 44%),' +
@@ -499,8 +499,8 @@
     /* aero glass: a soft top sheen and a slow diagonal glare over the shells */
     '.vr-sheet:after,.vr-pause-panel:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;' +
       'background:' +
-        'linear-gradient(180deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,.06) 13%,rgba(255,255,255,0) 32%,' +
-          'rgba(0,0,0,0) 74%,rgba(0,0,0,.12) 100%),' +
+        'linear-gradient(180deg,rgba(255,255,255,.2) 0%,rgba(255,255,255,.08) 15%,rgba(255,255,255,0) 36%,' +
+          'rgba(0,0,0,0) 74%,rgba(0,0,0,.14) 100%),' +
         'linear-gradient(114deg,rgba(255,255,255,.09) 0%,rgba(255,255,255,.025) 24%,rgba(255,255,255,0) 46%),' +
         'radial-gradient(120% 55% at 50% -8%,rgba(255,244,214,.1),rgba(255,244,214,0) 62%);' +
       'box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(255,255,255,.06)}',
@@ -613,24 +613,24 @@
     '.vpadbtn{cursor:pointer}',
     '.vpadbtn .pb-base{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.08)}',
     '.vpadbtn .pb-top{fill:rgba(255,255,255,.05);stroke:#ffd76e;stroke-width:1.6;transition:fill .15s,stroke .15s}',
-    '.vpadbtn .pb-letter{fill:#ffe9b0;text-anchor:middle;font-family:ui-monospace,Menlo,monospace;font-size:14px;font-weight:700}',
-    '.vpadbtn .pb-act{fill:#b0a3d8;text-anchor:middle;font-family:"Manrope",sans-serif;font-size:6.6px;font-weight:800;letter-spacing:.02em}',
+    '.vpadbtn .pb-letter{fill:#ffe9b0;text-anchor:middle;font-family:ui-monospace,Menlo,monospace;font-size:15px;font-weight:700}',
+    '.vpadbtn .pb-act{fill:#a99bd4;text-anchor:middle;font-family:"Manrope",sans-serif;font-size:6.4px;font-weight:800;letter-spacing:.02em}',
     '.vpadbtn:hover .pb-top{fill:rgba(255,215,110,.16)}',
     '.vpadbtn.is-listen .pb-top{fill:rgba(255,215,110,.3);stroke:#fff}',
     '.vpd path{fill:rgba(255,255,255,.05);stroke:rgba(255,215,110,.5);stroke-width:1.3;stroke-linejoin:round}',
     '.vpd circle{fill:rgba(255,215,110,.5)}',
-    '.vp-label{fill:#9188bc;text-anchor:middle;font-family:"Manrope",sans-serif;font-size:7.6px;font-weight:700;letter-spacing:.1em}',
+    '.vp-label{fill:#9188bc;text-anchor:middle;font-family:"Manrope",sans-serif;font-size:8.6px;font-weight:700;letter-spacing:.1em}',
     '.vs-base{fill:rgba(0,0,0,.28);stroke:rgba(255,255,255,.1)}',
     '.vs-ring{fill:rgba(255,255,255,.02);stroke:rgba(107,224,255,.5);stroke-width:1.4}',
     '.vs-dome{fill:url(#stickDome)}',
     '.vs-dot{fill:rgba(107,224,255,.3)}',
     '.vpbumper{cursor:pointer}',
-    '.vpbumper rect{fill:rgba(62,46,96,.97);stroke:rgba(255,215,110,.5);stroke-width:1.4;transition:fill .15s,stroke .15s}',
-    '.vpbumper:hover rect{fill:rgba(255,215,110,.2);stroke:#ffd76e}',
-    '.vpbumper.is-listen rect{fill:rgba(255,215,110,.32);stroke:#fff}',
-    '.vp-blabel{fill:#d8cdf2;text-anchor:middle;font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:.1em;pointer-events:none}',
+    '.vpbumper path{fill:rgba(62,46,96,.97);stroke:rgba(255,215,110,.5);stroke-width:1.4;transition:fill .15s,stroke .15s}',
+    '.vpbumper:hover path{fill:rgba(255,215,110,.2);stroke:#ffd76e}',
+    '.vpbumper.is-listen path{fill:rgba(255,215,110,.32);stroke:#fff}',
+    '.vp-blabel{fill:#e2d8fa;text-anchor:middle;font-family:ui-monospace,Menlo,monospace;font-size:9px;font-weight:700;letter-spacing:.08em;pointer-events:none}',
     '.vpguide,.vpstart{cursor:pointer}',
-    '.vpguide:hover circle:first-child,.vpstart:hover rect{fill:rgba(255,215,110,.2)}',
+    '.vpguide:hover circle:first-child,.vpstart:hover circle{fill:rgba(255,215,110,.2)}',
 
     /* guide */
     '.vr-guide-sheet{width:min(1020px,100%);max-height:min(93vh,940px);display:flex;flex-direction:column}',
@@ -648,7 +648,7 @@
     '.vr-guide-lede{font-size:11px;letter-spacing:.04em;line-height:1.9;color:#b9b0d8;margin:0 0 14px;max-width:860px}',
     '.vr-gdiagram{max-width:860px;margin:0 auto 18px}',
     '.vr-gdiagram svg{width:100%;height:auto;display:block}',
-    '.vr-gdiagram-pad{max-width:470px;margin:0 auto 10px}',
+    '.vr-gdiagram-pad{max-width:540px;margin:0 auto 6px}',
     '.vr-glegend{display:grid;grid-template-columns:1fr 1fr;gap:16px 26px;max-width:860px;margin:0 auto}',
     '@media(max-width:760px){.vr-glegend{grid-template-columns:1fr}}',
     '.vr-legcol h4{font-family:"Cinzel",serif;font-size:10.5px;letter-spacing:.22em;color:#d9b45a;' +
@@ -1329,104 +1329,151 @@
       '</g>';
   }
 
-  /* The gamepad: the plain silhouette of a dual-stick pad, traced as one
-   * continuous gold hairline over a purple glass body. The crown is flat, the
-   * shoulders roll out into two grips and a deep arch separates them. Every
-   * control sits where a hand would find it: left stick high on the left with
-   * the D-pad below it, the A/B/X/Y diamond on the right, the right stick low
-   * over the arch, LT/LB/RT/RB on the shoulders and Start/Back between them.
+  /* The gamepad: the silhouette of a dual-stick pad traced off the reference
+   * outline and mirrored about its centre, so the shell is symmetric to the
+   * unit. One gold hairline runs around a purple glass body: a crown with the
+   * two bumper humps, flanks that flare outward as they fall, grips with broad
+   * rounded ends and the wide arch between them. Controls sit where a hand
+   * expects them: left stick high on the left with the D-pad under it, the
+   * A/B/X/Y diamond on the right, the right stick low beneath it, the home
+   * button on the crown and the trigger and bumper strips on the shoulders.
    * Clicking any drawn element binds it. */
-  var PAD_OUTLINE =
-    'M360 148' +
-    'L472 148' +
-    'C502 150 524 160 538 178' +
-    'C562 208 574 250 582 298' +
-    'C590 348 596 398 592 442' +
-    'C588 484 576 512 550 524' +
-    'C526 535 499 528 489 504' +
-    'C481 485 477 467 469 453' +
-    'C456 433 429 423 402 418' +
-    'C388 415 374 414 360 414' +
-    'C346 414 332 415 318 418' +
-    'C291 423 264 433 251 453' +
-    'C243 467 239 485 231 504' +
-    'C221 528 194 535 170 524' +
-    'C144 512 132 484 128 442' +
-    'C124 398 130 348 138 298' +
-    'C146 250 158 208 182 178' +
-    'C196 160 218 150 248 148' +
-    'Z';
+  var PAD_HALF =
+    'M360.0 88.1' +
+    'C367.4 88.1 376.3 88.2 382.2 88.1C388.2 88.1 390.8 88.2 395.8 88.0' +
+    'C400.9 87.8 407.0 87.6 412.7 87.0C418.3 86.5 424.1 85.6 429.6 84.6' +
+    'C435.2 83.6 440.5 82.1 445.9 81.1C451.3 80.0 456.6 78.8 462.0 78.3' +
+    'C467.4 77.8 472.9 77.7 478.3 78.2C483.7 78.6 489.1 79.6 494.5 81.0' +
+    'C499.8 82.3 505.1 84.1 510.2 86.1C515.3 88.2 520.4 90.6 525.1 93.4' +
+    'C529.8 96.2 534.4 99.3 538.7 102.9C542.9 106.4 546.9 110.4 550.8 114.5' +
+    'C554.6 118.7 558.2 123.2 561.6 127.8C565.0 132.5 568.3 137.3 571.3 142.3' +
+    'C574.3 147.3 577.1 152.5 579.6 157.8C582.2 163.1 584.4 168.6 586.5 174.2' +
+    'C588.7 179.7 590.6 185.4 592.5 191.1C594.4 196.7 596.2 202.5 598.1 208.2' +
+    'C599.9 213.9 601.7 219.6 603.4 225.3C605.2 231.1 607.0 236.8 608.7 242.5' +
+    'C610.5 248.3 612.2 254.0 613.9 259.7C615.7 265.5 617.4 271.2 619.1 277.0' +
+    'C620.8 282.7 622.6 288.5 624.2 294.2C625.9 300.0 627.6 305.7 629.1 311.5' +
+    'C630.6 317.3 632.1 323.1 633.4 329.0C634.7 334.8 635.9 340.7 636.9 346.6' +
+    'C637.9 352.5 638.7 358.4 639.4 364.3C640.1 370.3 640.7 376.3 641.1 382.2' +
+    'C641.5 388.2 641.9 394.2 642.0 400.2C642.0 406.1 642.0 412.1 641.5 418.0' +
+    'C641.0 423.9 640.3 429.8 639.0 435.5C637.8 441.2 636.1 446.9 633.9 452.2' +
+    'C631.7 457.5 629.0 462.8 625.8 467.4C622.7 472.0 618.9 476.4 614.9 479.9' +
+    'C610.9 483.4 606.4 486.5 601.8 488.3C597.2 490.1 592.2 491.0 587.5 490.7' +
+    'C582.8 490.4 577.9 488.8 573.4 486.5C568.8 484.2 564.5 480.6 560.3 476.8' +
+    'C556.2 473.1 552.4 468.6 548.6 464.1C544.9 459.6 541.4 454.8 537.9 450.0' +
+    'C534.4 445.3 531.0 440.4 527.6 435.5C524.1 430.7 520.7 425.8 517.2 421.1' +
+    'C513.7 416.4 510.1 411.6 506.3 407.1C502.6 402.6 498.7 398.2 494.5 394.3' +
+    'C490.3 390.4 486.0 386.7 481.3 383.7C476.6 380.8 471.6 378.4 466.3 376.6' +
+    'C461.1 374.7 455.6 373.7 450.0 372.8C444.3 371.8 438.5 371.5 432.6 371.1' +
+    'C426.8 370.7 420.8 370.5 414.9 370.3C409.1 370.2 402.9 370.1 397.5 370.0' +
+    'C392.0 369.9 386.2 369.9 382.2 369.8C378.1 369.8 376.9 369.8 373.2 369.8' +
+    'C369.5 369.8 364.4 369.8 360.0 369.8';
+  var PAD_FILL = PAD_HALF + 'Z';
+  var PAD_MIRROR = 'translate(720,0) scale(-1,1)';
 
-  function svgPad(opts) {
-    opts = opts || {};
+  function svgPad() {
+    /* One paint layer of the shell: the right half plus its mirror image. */
+    function shell(paint, open) {
+      var d = open ? PAD_HALF : PAD_FILL;
+      return '<path d="' + d + '" ' + paint + '/>' +
+        '<path d="' + d + '" transform="' + PAD_MIRROR + '" ' + paint + '/>';
+    }
 
-    var face = [
-      padButtonSvg(496, 228, 23, 'Y', 'special', 3, false),
-      padButtonSvg(448, 276, 23, 'X', 'kick', 2, false),
-      padButtonSvg(544, 276, 23, 'B', 'jump', 1, false),
-      padButtonSvg(496, 324, 23, 'A', 'punch', 0, false),
-    ].join('');
+    function button(cx, cy, r, letter, action, index) {
+      return '<g class="vpadbtn" data-pad="' + index + '" data-act="' + action + '">' +
+        '<circle class="pb-base" cx="' + cx + '" cy="' + cy + '" r="' + (r + 2.5) + '"/>' +
+        '<circle class="pb-top" cx="' + cx + '" cy="' + cy + '" r="' + r + '"/>' +
+        '<text class="pb-letter" x="' + cx + '" y="' + (cy + 5) + '">' + letter + '</text>' +
+        '</g>';
+    }
 
-    var dpad =
-      '<g class="vpd">' +
-        '<path d="M237 364 H255 V386 H277 V404 H255 V426 H237 V404 H215 V386 H237 Z"/>' +
-        '<circle cx="246" cy="395" r="3.6"/>' +
-      '</g>';
-
-    var stick = function (cx, cy, label) {
+    /* Concentric rings, the way a stick is drawn in a line-art diagram. */
+    function stick(cx, cy, r) {
       return '<g class="vpstick">' +
-        '<circle class="vs-base" cx="' + cx + '" cy="' + (cy + 2) + '" r="' + (label ? 40 : 36) + '"/>' +
-        '<circle class="vs-ring" cx="' + cx + '" cy="' + cy + '" r="' + (label ? 31 : 28) + '"/>' +
-        '<circle class="vs-dome" cx="' + cx + '" cy="' + cy + '" r="' + (label ? 23 : 21) + '"/>' +
-        '<circle class="vs-ring" cx="' + cx + '" cy="' + cy + '" r="' + (label ? 13 : 12) + '" stroke-opacity=".28"/>' +
-        '<circle class="vs-dot" cx="' + cx + '" cy="' + cy + '" r="' + (label ? 6 : 5.4) + '"/>' +
-        (label ? '<text class="vp-label" x="' + cx + '" y="' + (cy + 58) + '">' + label + '</text>' : '') +
-      '</g>';
-    };
+        '<circle class="vs-base" cx="' + cx + '" cy="' + cy + '" r="' + r + '"/>' +
+        '<circle class="vs-ring" cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.78) + '"/>' +
+        '<circle class="vs-dome" cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.52) + '"/>' +
+        '<circle class="vs-ring" cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.26) + '" stroke-opacity=".35"/>' +
+        '<circle class="vs-dot" cx="' + cx + '" cy="' + cy + '" r="' + (r * 0.11) + '"/>' +
+        '</g>';
+    }
 
-    /* Triggers and bumpers sit on the shoulders: drawn before the body, so the
-     * shell itself hides their lower edge and they read as one piece. */
-    function shoulder(x1, x2, y1, y2, r, label, ly, fs, pad, act) {
-      return '<g class="vpbumper" data-pad="' + pad + '" data-act="' + act + '">' +
-        '<rect x="' + x1 + '" y="' + y1 + '" width="' + (x2 - x1) + '" height="' + (y2 - y1) + '" rx="' + r + '"/>' +
-        '<text x="' + ((x1 + x2) / 2) + '" y="' + ly + '" class="vp-blabel" font-size="' + fs + '">' + label + '</text>' +
-      '</g>';
+    /* Trigger and bumper on one strip per side, angled along the shoulder and
+     * split into two clickable halves. */
+    function shoulderStrip(cx, cy, w, h, rot, left, right) {
+      var x0 = cx - w / 2, x1 = cx + w / 2, y0 = cy - h / 2, y1 = cy + h / 2, r = h / 2;
+      function half(d, tx, info) {
+        return '<g class="vpbumper" data-pad="' + info[1] + '" data-act="' + info[2] + '">' +
+          '<path d="' + d + '"/>' +
+          '<text class="vp-blabel" x="' + tx + '" y="' + (cy + 3.6) + '">' + info[0] + '</text>' +
+          '</g>';
+      }
+      return '<g transform="rotate(' + rot + ' ' + cx + ' ' + cy + ')">' +
+        half('M' + cx + ' ' + y0 + ' H' + (x0 + r) + ' Q' + x0 + ' ' + y0 + ' ' + x0 + ' ' + (y0 + r) +
+          ' V' + (y1 - r) + ' Q' + x0 + ' ' + y1 + ' ' + (x0 + r) + ' ' + y1 + ' H' + cx + ' Z',
+          (x0 + cx) / 2, left) +
+        half('M' + cx + ' ' + y0 + ' H' + (x1 - r) + ' Q' + x1 + ' ' + y0 + ' ' + x1 + ' ' + (y0 + r) +
+          ' V' + (y1 - r) + ' Q' + x1 + ' ' + y1 + ' ' + (x1 - r) + ' ' + y1 + ' H' + cx + ' Z',
+          (x1 + cx) / 2, right) +
+        '</g>';
     }
 
     var shoulders =
-      shoulder(252, 346, 90, 120, 9, 'LT', 109, 7.6, 6, 'throw') +
-      shoulder(240, 356, 122, 158, 14, 'LB', 139, 9.6, 4, 'grapple') +
-      shoulder(374, 468, 90, 120, 9, 'RT', 109, 7.6, 7, 'sprint') +
-      shoulder(364, 480, 122, 158, 14, 'RB', 139, 9.6, 5, 'mount');
+      shoulderStrip(215, 109, 66, 26, -21.8, ['LT', 6, 'throw'], ['LB', 4, 'grapple']) +
+      shoulderStrip(505, 109, 66, 26, 21.8, ['RB', 5, 'mount'], ['RT', 7, 'sprint']);
 
+    /* Plus-shaped D-pad with a soft centre dot. */
+    var dpad =
+      '<g class="vpd">' +
+        '<path d="M278 235 H298 Q303 235 303 240 V267 H330 Q335 267 335 272 V292 ' +
+          'Q335 297 330 297 H303 V324 Q303 329 298 329 H278 Q273 329 273 324 V297 ' +
+          'H246 Q241 297 241 292 V272 Q241 267 246 267 H273 V240 Q273 235 278 235 Z"/>' +
+        '<circle cx="288" cy="282" r="4"/>' +
+      '</g>';
+
+    var face =
+      button(505, 149, 19, 'Y', 'special', 3) +
+      button(466, 188, 19, 'X', 'kick', 2) +
+      button(544, 188, 19, 'B', 'jump', 1) +
+      button(505, 227, 19, 'A', 'punch', 0);
+
+    /* The home button on the crown is the pad's emblem, not a binding; the two
+     * small system buttons under it carry pause and restart. */
     var centre =
-      '<g class="vpguide" data-pad="9" data-act="pause">' +
-        '<circle cx="360" cy="196" r="14" fill="rgba(255,255,255,.05)" stroke="#ffd76e" stroke-width="1.5"/>' +
-        '<path d="M360 190 l2.1 3.6 4 .8 -2.8 3 0.7 4.1 -4 -2 -4 2 0.7 -4.1 -2.8 -3 4 -0.8 z" ' +
-          'fill="rgba(255,215,110,.85)"/>' +
+      '<g class="vpguide">' +
+        '<circle cx="360" cy="121" r="19" fill="rgba(255,255,255,.04)" stroke="rgba(255,215,110,.5)" stroke-width="1.6"/>' +
+        '<path d="M360 111 l3 5.2 5.9 1 -4.2 4.4 1 6 -5.7 -2.9 -5.7 2.9 1 -6 -4.2 -4.4 5.9 -1 z" ' +
+          'fill="rgba(255,215,110,.55)"/>' +
       '</g>' +
-      '<text class="vp-label" x="360" y="224">START</text>' +
       '<g class="vpstart" data-pad="8" data-act="restart">' +
-        '<circle cx="360" cy="248" r="9" fill="rgba(255,255,255,.08)" ' +
-          'stroke="rgba(255,255,255,.34)" stroke-width="1.3"/>' +
-        '<path d="M356 248 h8" stroke="rgba(255,255,255,.5)" stroke-width="1.4" stroke-linecap="round"/>' +
+        '<circle cx="318" cy="180" r="10" fill="rgba(255,255,255,.06)" ' +
+          'stroke="rgba(255,215,110,.45)" stroke-width="1.4"/>' +
+        '<path d="M314.2 180 a3.8 3.8 0 1 0 1.3 -2.9" fill="none" stroke="rgba(255,215,110,.7)" ' +
+          'stroke-width="1.3" stroke-linecap="round"/>' +
       '</g>' +
-      '<text class="vp-label" x="360" y="274">BACK</text>';
+      '<text class="vp-label" x="318" y="205">' + T('act.restart') + '</text>' +
+      '<g class="vpstart" data-pad="9" data-act="pause">' +
+        '<circle cx="402" cy="180" r="10" fill="rgba(255,255,255,.06)" ' +
+          'stroke="rgba(255,215,110,.45)" stroke-width="1.4"/>' +
+        '<path d="M400 176 v8 M404 176 v8" stroke="rgba(255,215,110,.7)" stroke-width="1.4" ' +
+          'stroke-linecap="round"/>' +
+      '</g>' +
+      '<text class="vp-label" x="402" y="205">' + T('act.pause') + '</text>';
 
-    var seam =
-      '<path d="M148 232 C240 214 480 214 572 232" fill="none" ' +
-        'stroke="rgba(255,255,255,.07)" stroke-width="1.2"/>';
-
-    return '<svg class="vr-pad" viewBox="110 84 500 462" role="img" aria-label="' + T('tabPad') + '">' +
+    return '<svg class="vr-pad" viewBox="0 0 720 540" role="img" aria-label="' + T('tabPad') + '">' +
       '<defs>' +
         '<linearGradient id="padFill" x1="0" y1="0" x2="0" y2="1">' +
           '<stop offset="0" stop-color="#463469" stop-opacity=".99"/>' +
-          '<stop offset=".46" stop-color="#2a2042" stop-opacity=".99"/>' +
+          '<stop offset=".48" stop-color="#2a2042" stop-opacity=".99"/>' +
           '<stop offset="1" stop-color="#150f26" stop-opacity="1"/>' +
         '</linearGradient>' +
         '<linearGradient id="padSheen" x1="0" y1="0" x2="0" y2="1">' +
-          '<stop offset="0" stop-color="#ffffff" stop-opacity=".2"/>' +
-          '<stop offset=".38" stop-color="#ffffff" stop-opacity=".04"/>' +
+          '<stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>' +
+          '<stop offset=".42" stop-color="#ffffff" stop-opacity=".03"/>' +
+          '<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>' +
+        '</linearGradient>' +
+        '<linearGradient id="padGlare" x1="0" y1="0" x2="1" y2="1">' +
+          '<stop offset="0" stop-color="#ffffff" stop-opacity=".13"/>' +
+          '<stop offset=".55" stop-color="#ffffff" stop-opacity=".04"/>' +
           '<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>' +
         '</linearGradient>' +
         '<linearGradient id="padEdge" x1="0" y1="0" x2="0" y2="1">' +
@@ -1435,28 +1482,32 @@
           '<stop offset="1" stop-color="#c08f3c"/>' +
         '</linearGradient>' +
         '<radialGradient id="stickDome" cx=".42" cy=".34" r=".72">' +
-          '<stop offset="0" stop-color="#5b4d84" stop-opacity=".9"/>' +
-          '<stop offset=".58" stop-color="#2a2144" stop-opacity=".92"/>' +
-          '<stop offset="1" stop-color="#120d20" stop-opacity=".95"/>' +
+          '<stop offset="0" stop-color="#6d5c9c" stop-opacity=".85"/>' +
+          '<stop offset=".58" stop-color="#332852" stop-opacity=".88"/>' +
+          '<stop offset="1" stop-color="#171129" stop-opacity=".92"/>' +
         '</radialGradient>' +
+        '<clipPath id="padClip">' +
+          '<path d="' + PAD_FILL + '"/>' +
+          '<path d="' + PAD_FILL + '" transform="' + PAD_MIRROR + '"/>' +
+        '</clipPath>' +
         '<filter id="padGlow" x="-20%" y="-20%" width="140%" height="150%">' +
           '<feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".5"/>' +
           '<feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ffc861" flood-opacity=".2"/>' +
         '</filter>' +
       '</defs>' +
-      shoulders +
-      '<g filter="url(#padGlow)">' +
-        '<path d="' + PAD_OUTLINE + '" fill="url(#padFill)"/>' +
-        '<path d="' + PAD_OUTLINE + '" fill="url(#padSheen)"/>' +
-        '<path d="' + PAD_OUTLINE + '" fill="none" stroke="url(#padEdge)" stroke-width="2.8" stroke-linejoin="round"/>' +
-        '<path d="' + PAD_OUTLINE + '" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1" stroke-linejoin="round" transform="translate(0,2)"/>' +
+      '<g filter="url(#padGlow)">' + shell('fill="url(#padFill)"') + '</g>' +
+      '<g clip-path="url(#padClip)">' +
+        '<rect x="0" y="0" width="720" height="540" fill="url(#padSheen)"/>' +
+        '<path d="M20 300 L300 10 L392 10 L112 300 Z" fill="url(#padGlare)"/>' +
+        shoulders +
       '</g>' +
-      seam +
-      stick(250, 302, 'MOVE') + dpad +
-      stick(468, 390, '') +
+      shell('fill="none" stroke="url(#padEdge)" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"', true) +
+      stick(218, 185, 43) + dpad +
+      stick(433, 274, 43) +
       face + centre +
       '</svg>';
   }
+
   /* One row in a diagram legend: action name, P1 key, P2 key. */
   function legendRows(actions, usePad) {
     var b = bridge();
